@@ -101,11 +101,14 @@ func get_my_name() -> String:
 
 
 func handle_message(data: Dictionary):
-	if data.get("type") != "update_player" and data.get("type") != "delete_player":
+	var msg_type := str(data.get("type", ""))
+	if msg_type != "update_player" and msg_type != "delete_player":
 		return
-	if data.get("type") == "delete_player":
-		print("Deleteplayerevent")
-		playerManager.deletePlayers.append(data.get("name"))
+	if msg_type == "delete_player":
+		var delete_name := str(data.get("name", ""))
+		print("delete_player: ", delete_name)
+		if is_instance_valid(playerManager) and delete_name != "":
+			playerManager.removePlayer(delete_name)
 		return
 
 	var player_name := str(data.get("name", ""))

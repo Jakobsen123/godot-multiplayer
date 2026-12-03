@@ -55,9 +55,8 @@ void Socket::Start()
 
         if (type == "delete_player")
         {
-            std::cout << msg << "\n";
+            std::cout << msg << std::endl;
             RemoveClient(c);
-            return;
         }
         else if (ClientExists(c))
         {
