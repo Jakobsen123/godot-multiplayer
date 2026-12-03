@@ -14,7 +14,6 @@ var last_data := {}
 
 var playerManager: Node3D
 
-
 func _ready():
 	# Bind to any free local port (1 MB receive buffer) instead of connect_to_host(),
 	# which silently drops packets whose source doesn't exactly match the server.
