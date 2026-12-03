@@ -1,7 +1,7 @@
 extends Node
 
 const SERVER_IP = "172.20.128.28"
-const SERVER_PORT = 8000
+const SERVER_PORT = 8080
 const HEARTBEAT_INTERVAL = 1.0
 const DEBUG = true
 
@@ -13,7 +13,6 @@ var my_name := ""
 var last_data := {}
 
 var playerManager: Node3D
-
 
 func _ready():
 	# Bind to any free local port (1 MB receive buffer) instead of connect_to_host(),
