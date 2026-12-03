@@ -34,7 +34,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1447871, 0)
 [node name="Ground" type="StaticBody3D" parent="." unique_id=2070876492]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=510497318]
-transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0.0036125183, 0.0126411915, 0.007925987)
 material_override = SubResource("StandardMaterial3D_qt3lr")
 mesh = SubResource("PlaneMesh_e72e0")
 

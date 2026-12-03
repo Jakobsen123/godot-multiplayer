@@ -3,7 +3,7 @@
 #include "includes/packet.h"
 #include "includes/lib.h"
 
-constexpr int port = 8000;
+constexpr int port = 8080;
 
 int main()
 {
