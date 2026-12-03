@@ -2,6 +2,8 @@ extends CharacterBody3D
 
 var isLocalPlayer = true
 
+@onready var playerManager = get_tree().current_scene.get_node("PlayerManager")
+
 var SPEED = 7.0
 const NORMAL_SPEED = 7.0
 const DASH_SPEED = 15.0
