@@ -1,7 +1,7 @@
 extends Node
 
 const SERVER_IP = "172.20.128.28"
-const SERVER_PORT = 8000
+const SERVER_PORT = 8080
 const HEARTBEAT_INTERVAL = 1.0
 const DEBUG = true
 
